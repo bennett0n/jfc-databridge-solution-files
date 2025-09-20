@@ -1,0 +1,160 @@
+{
+	"info": {
+		"_postman_id": "90bf66fd-9988-4f77-9e53-92e19dd9d518",
+		"name": "order-sapi",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31882541"
+	},
+	"item": [
+		{
+			"name": "LOCAL POST /orders",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "123",
+						"type": "default"
+					},
+					{
+						"key": "client_secret",
+						"value": "123",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"orderId\": \"ORD00004\",\n  \"source\": \"Yummy App\",\n  \"customerName\": \"Alice\",\n  \"contact\": \"+639189876543\",\n  \"items\": [\n    {\n      \"productId\": \"P1002\",\n      \"name\": \"Chicken Meal\",\n      \"price\": 200,\n      \"quantity\": 2\n    },\n    {\n      \"productId\": \"P2003\",\n      \"name\": \"Burger\",\n      \"price\": 150,\n      \"quantity\": 1\n    }\n  ],\n  \"totalAmount\": 550,\n  \"paymentType\": \"CreditCard\",\n  \"orderDate\": \"2025-02-07T10:00:00Z\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8081/api/orders",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"orders"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "LOCAL GET /orders/{orderId}",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "123",
+						"type": "default"
+					},
+					{
+						"key": "client_secret",
+						"value": "123",
+						"type": "default"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8081/api/orders/02@FP-987654",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"orders",
+						"02@FP-987654"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SANDBX GET /orders/{orderId}",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "a10535b2b0814a77a82273d55e29b6e8",
+						"type": "default"
+					},
+					{
+						"key": "client_secret",
+						"value": "3e7F2Ef4d59B4D17B5fB9dBDf4B036d5",
+						"type": "default"
+					}
+				],
+				"url": {
+					"raw": "https://jfc-order-sapi-3jkxjn.5sc6y6-1.usa-e2.cloudhub.io/api/orders/ORD12345",
+					"protocol": "https",
+					"host": [
+						"jfc-order-sapi-3jkxjn",
+						"5sc6y6-1",
+						"usa-e2",
+						"cloudhub",
+						"io"
+					],
+					"path": [
+						"api",
+						"orders",
+						"ORD12345"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SANDBX POST /orders",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "a10535b2b0814a77a82273d55e29b6e8",
+						"type": "default"
+					},
+					{
+						"key": "client_secret",
+						"value": "3e7F2Ef4d59B4D17B5fB9dBDf4B036d5",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"orderId\": \"ORD00008\",\n  \"source\": \"Yummy App\",\n  \"customerName\": \"Alice\",\n  \"items\": [],\n  \"totalAmount\": 550,\n  \"orderDate\": \"2025-02-07T10:00:00Z\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://jfc-order-sapi-3jkxjn.5sc6y6-1.usa-e2.cloudhub.io/api/orders",
+					"protocol": "https",
+					"host": [
+						"jfc-order-sapi-3jkxjn",
+						"5sc6y6-1",
+						"usa-e2",
+						"cloudhub",
+						"io"
+					],
+					"path": [
+						"api",
+						"orders"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

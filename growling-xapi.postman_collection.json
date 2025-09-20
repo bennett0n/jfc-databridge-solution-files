@@ -1,0 +1,160 @@
+{
+	"info": {
+		"_postman_id": "b47353e2-e88e-437f-a594-7ab9a620b16d",
+		"name": "growling-xapi",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31882541"
+	},
+	"item": [
+		{
+			"name": "LOCAL POST /orders",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "123",
+						"type": "default"
+					},
+					{
+						"key": "client_secret",
+						"value": "123",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"orderId\": \"FP-987656\",\n  \"buyer\": {\n    \"fullName\": \"Charlie\",\n    \"contact\": \"+639189876543\"\n  },\n  \"foodItems\": [\n    {\n      \"productCode\": \"FP-9090\",\n      \"name\": \"Spaghetti\",\n      \"priceEach\": 150,\n      \"qty\": 1\n    }\n  ],\n  \"amountDue\": 150,\n  \"paymentType\": \"CreditCard\",\n  \"orderedAt\": \"2025-02-07T10:20:00Z\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8081/api/orders",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"orders"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "LOCAL GET /orders/{orderId}",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "123",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "123",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8081/api/orders/FP-987656",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"orders",
+						"FP-987656"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SANDBX GET /orders/{orderId}",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "655b29f7f0ee4001808133c9e9e0a39e",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "f8C51675AbC84460aE8c2b3C40a30720",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://jfc-growling-tiger-xapi-3jkxjn.5sc6y6-1.usa-e2.cloudhub.io/api/orders/FP-987654",
+					"protocol": "https",
+					"host": [
+						"jfc-growling-tiger-xapi-3jkxjn",
+						"5sc6y6-1",
+						"usa-e2",
+						"cloudhub",
+						"io"
+					],
+					"path": [
+						"api",
+						"orders",
+						"FP-987654"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SANDBX POST /orders/{orderId}",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "655b29f7f0ee4001808133c9e9e0a39e",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "f8C51675AbC84460aE8c2b3C40a30720",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"orderId\": \"FP-987657\",\n  \"buyer\": {\n    \"fullName\": \"Charlie\",\n    \"contact\": \"+639189876543\"\n  },\n  \"foodItems\": [\n    {\n      \"productCode\": \"FP-9090\",\n      \"name\": \"Spaghetti\",\n      \"priceEach\": 150,\n      \"qty\": 1\n    }\n  ],\n  \"amountDue\": 150,\n  \"paymentType\": \"CreditCard\",\n  \"orderedAt\": \"2025-02-07T10:20:00Z\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://jfc-growling-tiger-xapi-3jkxjn.5sc6y6-1.usa-e2.cloudhub.io/api/orders",
+					"protocol": "https",
+					"host": [
+						"jfc-growling-tiger-xapi-3jkxjn",
+						"5sc6y6-1",
+						"usa-e2",
+						"cloudhub",
+						"io"
+					],
+					"path": [
+						"api",
+						"orders"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

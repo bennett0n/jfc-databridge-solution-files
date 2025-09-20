@@ -1,0 +1,160 @@
+{
+	"info": {
+		"_postman_id": "51cca5fe-84af-421f-baeb-24cea6f17016",
+		"name": "yummy-xapi",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31882541"
+	},
+	"item": [
+		{
+			"name": "LOCAL GET /orders/{orderReference}",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "123",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "123",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8081/api/orders/GRB-20250207-010",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"orders",
+						"GRB-20250207-010"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "LOCAL POST /orders",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "123",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "123",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"orderReference\": \"GRB-20250207-010\",\n  \"customer\": {\n    \"name\": \"Bob\",\n    \"phone\": \"+639171234567\"\n  },\n  \"items\": [\n    {\n      \"id\": \"P3003\",\n      \"description\": \"Fries\",\n      \"unitPrice\": 100,\n      \"quantity\": 2\n    }\n  ],\n  \"totalCost\": 200,\n  \"paymentMethod\": \"YummyPay\",\n  \"timestamp\": \"2025-02-07T10:15:00Z\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8081/api/orders",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8081",
+					"path": [
+						"api",
+						"orders"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SANDBX GET /orders/id",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "c0da05a29feb44bf9623d1b595764525",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "9654D57F46B348F7b1a3537C1dac931b",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://jfc-yummy-app-xapi-3jkxjn.5sc6y6-3.usa-e2.cloudhub.io/api/orders/GRB-20250207-011",
+					"protocol": "https",
+					"host": [
+						"jfc-yummy-app-xapi-3jkxjn",
+						"5sc6y6-3",
+						"usa-e2",
+						"cloudhub",
+						"io"
+					],
+					"path": [
+						"api",
+						"orders",
+						"GRB-20250207-011"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "SANDBX POST /orders",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "client_id",
+						"value": "c0da05a29feb44bf9623d1b595764525",
+						"type": "text"
+					},
+					{
+						"key": "client_secret",
+						"value": "9654D57F46B348F7b1a3537C1dac931b",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"orderReference\": \"GRB-20250207-011\",\n  \"customer\": {\n    \"name\": \"Bob\",\n    \"phone\": \"+639171234567\"\n  },\n  \"items\": [\n    {\n      \"id\": \"P3003\",\n      \"description\": \"Fries\",\n      \"unitPrice\": 100,\n      \"quantity\": 2\n    }\n  ],\n  \"totalCost\": 200.50,\n  \"paymentMethod\": \"YummyPay\",\n  \"timestamp\": \"2025-02-07T10:15:00Z\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://jfc-yummy-app-xapi-3jkxjn.5sc6y6-3.usa-e2.cloudhub.io/api/orders",
+					"protocol": "https",
+					"host": [
+						"jfc-yummy-app-xapi-3jkxjn",
+						"5sc6y6-3",
+						"usa-e2",
+						"cloudhub",
+						"io"
+					],
+					"path": [
+						"api",
+						"orders"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
